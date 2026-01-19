@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="inherit_horario" inherit_id="sale.report_saleorder_document">
+        <xpath expr="//div[@class='page']" position="inside">
+            <br/>
+            <div class="row" style="border-top: 1px solid black; font-size: 10px">
+                <p style="color:grey;"><bold>Aviso Importante: </bold>  El horario de recepción de mercancía y atención telefónica es de Lunes a Viernes de 08:00 a 17:00. </p>
+            </div>
+
+        </xpath>
+    </template>
+</odoo>
